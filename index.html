@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Foodie — delicious food delivered to your door." />
+  <title>Foodie | Delicious Food Delivered to You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-icon">🍴</span><span>Foodie</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav class="nav" id="nav">
+      <a class="active" href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#offers">Offers</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" aria-label="Search" id="searchBtn">⌕</button>
+      <button class="icon-btn user-icon" aria-label="Account">♙</button>
+      <button class="icon-btn cart-head" aria-label="Shopping cart" id="cartTop">🛒<span
+          id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">FRESH • TASTY • FAST</p>
+        <h1>Delicious Food<br><span>Delivered to You</span></h1>
+        <p>Order your favorite meals online<br class="desktop-break"> and enjoy at home.</p>
+        <a class="primary-btn" href="#menu">Order Now <span>→</span></a>
+      </div>
+      <div class="hero-food" role="img" aria-label="Juicy burger, fries and a cold drink"></div>
+      <div class="slider-dots"><i></i><i></i><i></i></div>
+    </section>
+
+    <section class="categories" aria-label="Food categories">
+      <button class="category active" data-category="All"><span>🍔</span>Burgers</button>
+      <button class="category" data-category="Pizza"><span>🍕</span>Pizza</button>
+      <button class="category" data-category="Biryani"><span>🍛</span>Biryani</button>
+      <button class="category" data-category="Noodles"><span>🍜</span>Noodles</button>
+      <button class="category" data-category="Chicken"><span>🍗</span>Chicken</button>
+      <button class="category" data-category="Desserts"><span>🍰</span>Desserts</button>
+      <button class="category" data-category="Drinks"><span>🥤</span>Drinks</button>
+    </section>
+
+    <section class="popular section-wrap" id="menu">
+      <div class="section-heading">
+        <h2>Popular Dishes</h2><a href="#menu" id="viewAll">View All <span>→</span></a>
+      </div>
+      <div class="dish-grid" id="dishGrid">
+        <article class="dish-card" data-category="Burgers" data-name="Cheese Burger" data-price="249">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=85"
+            alt="Cheese burger">
+          <div class="dish-info">
+            <h3>Cheese Burger</h3>
+            <p class="rating">★ <b>4.6</b> (320)</p>
+            <div class="dish-bottom"><strong>₹249</strong><button class="add-btn"
+                aria-label="Add Cheese Burger to cart">🛒</button></div>
+          </div>
+        </article>
+        <article class="dish-card" data-category="Pizza" data-name="Veg Pizza" data-price="499">
+          <img src="https://images.unsplash.com/photo-151 Pizza" alt="Veg pizza"
+            onerror="this.src='https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=700&q=85'">
+          <div class="dish-info">
+            <h3>Veg Pizza</h3>
+            <p class="rating">★ <b>4.5</b> (210)</p>
+            <div class="dish-bottom"><strong>₹499</strong><button class="add-btn"
+                aria-label="Add Veg Pizza to cart">🛒</button></div>
+          </div>
+        </article>
+        <article class="dish-card" data-category="Biryani" data-name="Chicken Biryani" data-price="299">
+          <img src="https://www.cubesnjuliennes.com/wp-content/uploads/2020/01/Chicken-Biryani-1025x1536.jpg"
+            alt="Chicken biryani">
+          <div class="dish-info">
+            <h3>Chicken Biryani</h3>
+            <p class="rating">★ <b>4.8</b> (450)</p>
+            <div class="dish-bottom"><strong>₹299</strong><button class="add-btn"
+                aria-label="Add Chicken Biryani to cart">🛒</button></div>
+          </div>
+        </article>
+        <article class="dish-card" data-category="Chicken" data-name="Fried Chicken" data-price="349">
+          <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=700&q=85"
+            alt="Fried chicken">
+          <div class="dish-info">
+            <h3>Fried Chicken</h3>
+            <p class="rating">★ <b>4.6</b> (180)</p>
+            <div class="dish-bottom"><strong>₹349</strong><button class="add-btn"
+                aria-label="Add Fried Chicken to cart">🛒</button></div>
+          </div>
+        </article>
+        <article class="dish-card extra-card" data-category="Noodles" data-name="Hakka Noodles" data-price="199">
+          <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=85"
+            alt="Noodles">
+          <div class="dish-info">
+            <h3>Hakka Noodles</h3>
+            <p class="rating">★ <b>4.4</b> (150)</p>
+            <div class="dish-bottom"><strong>₹199</strong><button class="add-btn">🛒</button></div>
+          </div>
+        </article>
+        <article class="dish-card extra-card" data-category="Desserts" data-name="Chocolate Cake" data-price="179">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=85"
+            alt="Chocolate cake">
+          <div class="dish-info">
+            <h3>Chocolate Cake</h3>
+            <p class="rating">★ <b>4.7</b> (95)</p>
+            <div class="dish-bottom"><strong>₹179</strong><button class="add-btn">🛒</button></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No dishes found in this category.</p>
+    </section>
+
+    <section class="offer-banner" id="offers">
+      <div>
+        <p class="offer-kicker">LIMITED TIME OFFER</p>
+        <h2>Special Combo Offer</h2>
+        <p>Get Burger + Fries + Drink</p>
+      </div>
+      <div class="discount">20%<small>OFF</small></div>
+      <div class="offer-food" aria-hidden="true">🍔 🍟 🥤</div>
+    </section>
+
+    <section class="how section-wrap" id="about">
+      <h2>How to Order</h2>
+      <div class="steps">
+        <div class="step"><span>▤</span>
+          <h3>Choose Food</h3>
+          <p>Browse the menu<br>and pick your items</p>
+        </div>
+        <b class="step-arrow">→</b>
+        <div class="step"><span>🛒</span>
+          <h3>Add to Cart</h3>
+          <p>Review your order<br>and checkout</p>
+        </div>
+        <b class="step-arrow">→</b>
+        <div class="step"><span>▣</span>
+          <h3>Make Payment</h3>
+          <p>Pay securely<br>online</p>
+        </div>
+        <b class="step-arrow">→</b>
+        <div class="step"><span>🛵</span>
+          <h3>Get It Delivered</h3>
+          <p>Enjoy your food<br>at your doorstep</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-brand"><a class="brand" href="#home"><span
+          class="brand-icon">🍴</span><span>Restaurant</span></a>
+      <p>Fresh Food | Fast Delivery</p>
+    </div>
+    <div>
+      <h3>Quick Links</h3>
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#offers">Offers</a>
+      <a href="#about">About Us</a>
+    </div>
+    <div>
+      <h3>Support</h3>
+      <a href="#contact">FAQs</a>
+      <a href="#contact">Track Order</a>
+      <a href="#contact">Contact Us</a>
+      <a href="#contact">Help Center</a>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <p>☎ &nbsp;+91 93829 07897</p>
+      <p>✉ &nbsp;bishnuhalder880@gmail.com</p>
+      <p>⌖ &nbsp;Murshidabad, West bengal, India</p>
+
+      <div class="social-icons">
+        <a href="https://www.facebook.com/BishnuHalder(Art)" aria-label="Facebook">
+          <i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://www.linkedin.com/in/bishnu-halder-b08448427" aria-label="LinkedIn"><i
+            class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://www.instagram.com/bishnu_art_studio?obrf=MW9nZG40Z3dqY2JteQ==" aria-label="Instagram"><i
+            class="fa-brands fa-instagram"></i></a>
+        <a href="https://github.com/bishnuhalder624-png" aria-label="Github"><i class="fa-brands fa-github"></i></a>
+      </div>
+
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <dialog id="cartDialog" class="cart-dialog">
+    <div class="dialog-head">
+      <h2>Your Cart</h2><button id="closeCart" aria-label="Close cart">✕</button>
+    </div>
+    <div id="cartItems" class="cart-items">
+      <p>Your cart is empty.</p>
+    </div>
+    <div class="cart-total"><span>Total</span><strong id="cartTotal">₹0</strong></div>
+    <button class="checkout-btn" id="checkoutBtn">Proceed to Checkout</button>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+
+</html>
